@@ -379,6 +379,25 @@
     package-manager-detector "^1.9.0"
     tinyexec "^1.3.1"
 
+"@devframes/hub@^1.0.0":
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/@devframes/hub/-/hub-1.5.0.tgz#34a6b3a904c03357d16d88a38574f1e6200a35dc"
+  integrity sha512-ud27anKc7mMzRLO9xVQoBjK6D1OhgPEC8omdEEUZYbhy4i5cEJZmY5Udp/7Iic3HmqtsZSlUDtxl73rybEp0oQ==
+  dependencies:
+    destr "^2.0.5"
+    h3 "^2.0.8"
+    pathe "^2.0.3"
+    tinyexec "^1.3.1"
+    zigpty "^0.2.1"
+
+"@devframes/json-render@^1.0.0":
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/@devframes/json-render/-/json-render-1.5.0.tgz#3437013b0724b4d526e120c9cccaa3f449097b37"
+  integrity sha512-Dq9mkOLM7FjryBG3w5tm4cNS3+eeGe9vycc82EfPe2CvzyvS+fXNgObI7t+qcioRzrc/7WivqOLib27aXP8LQQ==
+  dependencies:
+    "@json-render/core" "^0.23.1"
+    zod "^4.6.7"
+
 "@dxup/nuxt@^0.5.11":
   version "0.5.11"
   resolved "https://registry.yarnpkg.com/@dxup/nuxt/-/nuxt-0.5.11.tgz#c39748c5d7364c304157a60c885ff0b0cf9c9aaa"
@@ -766,6 +785,13 @@
   version "4.4.2"
   resolved "https://registry.yarnpkg.com/@js-sdsl/ordered-map/-/ordered-map-4.4.2.tgz#9299f82874bab9e4c7f9c48d865becbfe8d6907c"
   integrity sha512-iUKgm52T8HOE/makSxjqoWhe95ZJA1/G1sYsGev2JDKUSS14KAgg1LHb+Ba+IPow0xflbnSkOsZcO08C7w1gYw==
+
+"@json-render/core@^0.23.1":
+  version "0.23.2"
+  resolved "https://registry.yarnpkg.com/@json-render/core/-/core-0.23.2.tgz#96de123fe3b19d25cfeaa7de93e08e23232c7e3e"
+  integrity sha512-2BRXjS2uWLLmlPnlw9kvtCYJFSmnYqBhUyqf6dx7MheKhedGoz80rf4s0XTdGDVue2MLwnFqpcamcEnHi1HLeQ==
+  dependencies:
+    zod "^4.3.6"
 
 "@keyv/bigmap@^1.3.1":
   version "1.3.1"
@@ -1991,6 +2017,18 @@
     picomatch "^4.0.4"
     resolve-from "^5.0.0"
 
+"@vitejs/devtools-kit@^0.7.6":
+  version "0.7.6"
+  resolved "https://registry.yarnpkg.com/@vitejs/devtools-kit/-/devtools-kit-0.7.6.tgz#92f9f0e3c3e1109090d5b370a7ee61c05b16ac4d"
+  integrity sha512-VtnTo296ypQyksFcPgrUyDDxh/SuAa/18uWEitbODcJIu5eilMFQyaSzsLKgp0HQPsxo/Kfzbfl5gowNGfjwqQ==
+  dependencies:
+    "@devframes/hub" "^1.0.0"
+    "@devframes/json-render" "^1.0.0"
+    devframe "^1.0.0"
+    local-pkg "^1.2.1"
+    nostics "^1.3.0"
+    package-manager-detector "^1.8.0"
+
 "@vitejs/plugin-vue-jsx@^5.1.6":
   version "5.1.7"
   resolved "https://registry.yarnpkg.com/@vitejs/plugin-vue-jsx/-/plugin-vue-jsx-5.1.7.tgz#b9969fec65f6039aadd98821eda34ee7cf36a84a"
@@ -2223,10 +2261,15 @@ ansi-styles@^6.2.1:
   resolved "https://registry.yarnpkg.com/ansi-styles/-/ansi-styles-6.2.3.tgz#c044d5dcc521a076413472597a1acb1f103c4041"
   integrity sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==
 
-ansis@^4.3.0, ansis@^4.3.1:
+ansis@^4.3.1:
   version "4.3.1"
   resolved "https://registry.yarnpkg.com/ansis/-/ansis-4.3.1.tgz#2815c1ef490adaf0d612ae3a699e90cbcf70a917"
   integrity sha512-BJ8/l4R5LRE7hW9WdSuGYrLSHi2ynxeFpDFbH0K/CgNeY/tyhk+vO6TYxXC5r5CpUhNVX310xzPsN/H9lCdfOA==
+
+ansis@^4.4.0:
+  version "4.6.0"
+  resolved "https://registry.yarnpkg.com/ansis/-/ansis-4.6.0.tgz#b5dff5cdc3b189c0ef545c235a02372efa67d3f3"
+  integrity sha512-wz6SzXjMHELF8Q0dvMj3HKSRvnOxFwE91kH2BSgAf3ogDujfsjCdwUAsMfKtFonIIH8zSJHJXjeeDeyBkUP5ZQ==
 
 anymatch@^3.1.3:
   version "3.1.3"
@@ -2732,7 +2775,7 @@ crossws@^0.3.5:
   dependencies:
     uncrypto "^0.1.3"
 
-crossws@^0.4.10:
+crossws@^0.4.10, crossws@^0.4.17:
   version "0.4.17"
   resolved "https://registry.yarnpkg.com/crossws/-/crossws-0.4.17.tgz#ef7c5366b8f99ac7fbd776517c7322d06cfcd290"
   integrity sha512-YG2kyfafNXKmu7e6k64yrj6whrw7m5sBIsOSXOlJ/72X3TQWRQuw8DhvXFDcBk8HF77PnTSygnm7xpYCTnFpow==
@@ -2843,6 +2886,17 @@ devframe@^0.8.0:
     pathe "^2.0.3"
     ufo "^1.6.4"
 
+devframe@^1.0.0:
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/devframe/-/devframe-1.5.0.tgz#e78a96cdcad624490dee63d50efc93bd8a3551a7"
+  integrity sha512-6Gx8i32e7+PrmxE0yZ6UTsOQLbYoFr0WEScFBG3yf0e0HGbrBjYCpT5D71CWGMnXGwPowbSPYSU2QJjFx1/S+w==
+  dependencies:
+    crossws "^0.4.17"
+    h3 "^2.0.8"
+    nostics "^1.4.0"
+    package-manager-detector "^1.9.0"
+    pathe "^2.0.3"
+
 dot-prop@^10.2.0:
   version "10.2.0"
   resolved "https://registry.yarnpkg.com/dot-prop/-/dot-prop-10.2.0.tgz#c2689cc5991a31b4c807f0d36af683fee333db8f"
@@ -2904,6 +2958,11 @@ error-stack-parser-es@^1.0.5:
   version "1.0.5"
   resolved "https://registry.yarnpkg.com/error-stack-parser-es/-/error-stack-parser-es-1.0.5.tgz#e6a1655dd12f39bb3a85bf4c7088187d78740327"
   integrity sha512-5qucVt2XcuGMcEGgWI7i+yZpmpByQ8J1lHhcL7PwqCwu9FPP3VUXzT4ltHe5i2z9dePwEHcDVOAfSnHsOlCXRA==
+
+error-stack-parser-es@^2.0.1:
+  version "2.0.1"
+  resolved "https://registry.yarnpkg.com/error-stack-parser-es/-/error-stack-parser-es-2.0.1.tgz#7d1f0599a2d973e08aab85eebe8384e4fd2cf31d"
+  integrity sha512-J36ntO+rMQVRuR/umlmxmfLi4TpWwtmTnHoJoXTiC2xDNazs0VDPKcX6pbhZMDd2HFtH9isMBJXMdbki+A++Pg==
 
 errx@^0.2.2:
   version "0.2.2"
@@ -3554,6 +3613,14 @@ h3@^2.0.1-rc.26:
   dependencies:
     rou3 "^0.9.1"
     srvx "^0.12.4"
+
+h3@^2.0.8:
+  version "2.1.1"
+  resolved "https://registry.yarnpkg.com/h3/-/h3-2.1.1.tgz#36447a246ad6e81c31da8aee47544539e5827867"
+  integrity sha512-yRUnPlR5YTaEjF7QMv1EupeJK8AiWot2VVyIJzMM/7dgdEvWGYCD1bDlTfm0o0tglpagRBlQKmnDliLS+0nFmA==
+  dependencies:
+    rou3 "^1.0.0"
+    srvx "^1.0.10"
 
 hashery@^1.4.0, hashery@^1.5.1:
   version "1.5.1"
@@ -4538,7 +4605,7 @@ onetime@^6.0.0:
   dependencies:
     mimic-fn "^4.0.0"
 
-open@^11.0.0:
+open@^11.0.0, open@^11.0.4:
   version "11.0.4"
   resolved "https://registry.yarnpkg.com/open/-/open-11.0.4.tgz#10d20dfdb558c71e5149b2d789ad6995caf697ca"
   integrity sha512-++Zlftm0kVLPmzC06t6epuWmcRMDbI4z5P3NNX979WA/k23+NtSOynEGzsVfZwguKw2mi5umVgnBlJQMwRz4Pg==
@@ -4612,7 +4679,7 @@ package-manager-detector@^1.7.0:
   resolved "https://registry.yarnpkg.com/package-manager-detector/-/package-manager-detector-1.8.0.tgz#70c9a2c4bd1a513dcd6cad006a9fcebec22a1253"
   integrity sha512-yQA4H19AmPEoMUeavPMDIe1higySl/gH/yaQrkT/s07Qp+7pp2hYz30N3z2l5BkjVkF9Ow6o0wjJamm2y7Sn0A==
 
-package-manager-detector@^1.9.0:
+package-manager-detector@^1.8.0, package-manager-detector@^1.9.0:
   version "1.10.0"
   resolved "https://registry.yarnpkg.com/package-manager-detector/-/package-manager-detector-1.10.0.tgz#815bb3367702384c6f48d044ccc1c4f99bcc7048"
   integrity sha512-FlC7wr4YYRfVyk1E3u3qwi7Vh6qVvPowYkHQSDEoSKCN0o0F7w0TzNfJSBb/1rwEQbU3c96Exx/2vMYiCIx+wQ==
@@ -5254,7 +5321,7 @@ srvx@^0.12.4:
   resolved "https://registry.yarnpkg.com/srvx/-/srvx-0.12.5.tgz#917280d1d52b7f9e841e3252f733935a7522e0f6"
   integrity sha512-IuvtDNQg5EIwv3c6dleyau7u8hCyGQ7D6+V/QM799Aud07z0wCUcurKLTRfyG33C8oUY+UWcVBFkfHMcbtmRLA==
 
-srvx@^1.0.8:
+srvx@^1.0.10, srvx@^1.0.8:
   version "1.0.10"
   resolved "https://registry.yarnpkg.com/srvx/-/srvx-1.0.10.tgz#57c6eeeb0c227e560d644266200aed53069c8bb9"
   integrity sha512-3kIzb8RHaNTTuQEy/9hgh/UQudSzqYP6kZzyzBBULm1D4kGbgBU867Q/2kCfWS0X3GZuVEgmOKcY0nAXXBePXg==
@@ -5789,19 +5856,6 @@ verkit@^0.5.0:
   resolved "https://registry.yarnpkg.com/verkit/-/verkit-0.5.0.tgz#8b7617dda9ad2edb7851c6a4ff5f3ca428482401"
   integrity sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==
 
-vite-dev-rpc@^2.0.0:
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/vite-dev-rpc/-/vite-dev-rpc-2.0.0.tgz#fd12621897f551d49a0b1a31ae7085aba77192aa"
-  integrity sha512-yKwbTwdHKSD2k/aGqyWpPHepo45OQc8lH3/6IfT4ZqeKE26ooKvi4WIEKzqWav8v+9Is8u1k8q54hvOmqASazA==
-  dependencies:
-    birpc "^4.0.0"
-    vite-hot-client "^2.2.0"
-
-vite-hot-client@^2.2.0:
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/vite-hot-client/-/vite-hot-client-2.2.0.tgz#284fa1afa63cc8781d079515884eb49d2890ac2f"
-  integrity sha512-76Zs9zrHbH7M7wqeyooGQKdX+yg0pQ0xuQ1PbFp4z5a0Lzn2e5IPFoCswnmqZ4GiwqB4Jo3WcDAMO9jARTJl8w==
-
 vite-node@^6.0.0:
   version "6.0.0"
   resolved "https://registry.yarnpkg.com/vite-node/-/vite-node-6.0.0.tgz#d15611ac5a18a6f998448e0b07b099bf08c0010e"
@@ -5824,20 +5878,20 @@ vite-plugin-checker@^1.1.0:
     picomatch "^4.0.4"
     tinyexec "^1.2.4"
 
-vite-plugin-inspect@^11.4.1:
-  version "11.4.1"
-  resolved "https://registry.yarnpkg.com/vite-plugin-inspect/-/vite-plugin-inspect-11.4.1.tgz#f8b5b985ae1183d32e7a1dcee28d2607b62277e6"
-  integrity sha512-ShOFe2PURXGvRS5OrgmOLZOCwDTD7dEBVt0tMpFPKb9AsvqXKCRGM8QgKrUbRbJYFXScHvDPpGRd28rYidC0tA==
+vite-plugin-inspect@^12.0.0:
+  version "12.1.0"
+  resolved "https://registry.yarnpkg.com/vite-plugin-inspect/-/vite-plugin-inspect-12.1.0.tgz#9d7780c1f2ee6d6fde088b53c2aa15d9ff08a518"
+  integrity sha512-RTUOcJ0EklTBfx5CRbt7YkFAB072qUBk/QeBCUacVVrp/mFPzs3UdWJvnLt1GzHbJ9qoG2rrOdHhtdE9KbNBFw==
   dependencies:
-    ansis "^4.3.0"
-    error-stack-parser-es "^1.0.5"
-    obug "^2.1.1"
-    ohash "^2.0.11"
-    open "^11.0.0"
+    "@vitejs/devtools-kit" "^0.7.6"
+    ansis "^4.4.0"
+    error-stack-parser-es "^2.0.1"
+    obug "^3.0.0"
+    ohash "^2.0.12"
+    open "^11.0.4"
     perfect-debounce "^2.1.0"
     sirv "^3.0.2"
-    unplugin-utils "^0.3.1"
-    vite-dev-rpc "^2.0.0"
+    unplugin-utils "^0.3.2"
 
 vite@^8.0.0, vite@^8.4.0:
   version "8.4.2"
@@ -6065,6 +6119,11 @@ youch@^4.1.1:
     cookie-es "^3.0.1"
     youch-core "^0.3.3"
 
+zigpty@^0.2.1:
+  version "0.2.1"
+  resolved "https://registry.yarnpkg.com/zigpty/-/zigpty-0.2.1.tgz#9ca77e122f9b833d59743e868fafb8550e9c278f"
+  integrity sha512-MR9JqJx2wf5f4wz8zpx050AlqrmWeIW+1h0SO5iEyhG3HFRjY5luC3szS2ux2EGuPjE5OU9ZAuiCBeMWBTrqZw==
+
 zip-stream@^7.0.2:
   version "7.0.5"
   resolved "https://registry.yarnpkg.com/zip-stream/-/zip-stream-7.0.5.tgz#57b25db7c1be3cb4934ab480338dea490eb5ab8c"
@@ -6073,3 +6132,8 @@ zip-stream@^7.0.2:
     compress-commons "^7.0.0"
     normalize-path "^3.0.0"
     readable-stream "^4.0.0"
+
+zod@^4.3.6, zod@^4.6.7:
+  version "4.6.7"
+  resolved "https://registry.yarnpkg.com/zod/-/zod-4.6.7.tgz#e806cf64a7f4e37635ce9f2f52c04c3766f75e5b"
+  integrity sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==
